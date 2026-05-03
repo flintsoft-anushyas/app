@@ -1,0 +1,42 @@
+server:
+    port: 8070
+---
+spring:
+    config:
+        activate:
+            on-profile: dev
+
+server:
+    port: 8081
+
+app:
+    name: MyApp-DEV
+    version: 1.0-DEV
+    author: DevUser
+---
+spring:
+    config:
+        activate:
+            on-profile: prod
+
+app:
+    name: MyApp-prod
+    version: 1.0-prod
+    author: ProdUser
+
+server:
+    port: 8082
+
+---
+spring:
+    config:
+        activate:
+            on-profile: test
+
+app:
+    name: MyApp-test
+    version: 1.0-test
+    author: TestUser
+
+server:
+    port: 8083
